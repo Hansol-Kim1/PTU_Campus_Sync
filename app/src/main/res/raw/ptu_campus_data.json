@@ -1,0 +1,44 @@
+{
+  "university": "평택대학교",
+  "buildings": [
+    {
+      "id": "it_hall",
+      "name": "IT관",
+      "gps_anchors": [
+        {"name": "복도 서쪽 끝(입구)", "x": 20, "y": 91, "lat": null, "lon": null},
+        {"name": "복도 동쪽 끝", "x": 240, "y": 91, "lat": null, "lon": null}
+      ],
+      "floors": [
+        {
+          "floor": 3,
+          "rooms": [
+            {"code": "301", "name": "시스템프로그래밍 실습실", "x": 120, "y": 45},
+            {"code": "302", "name": "AI 융합 강의실", "x": 200, "y": 45}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "century_hall",
+      "name": "100주년기념관",
+      "floors": [
+        {
+          "floor": 2,
+          "rooms": [
+            {"code": "201", "name": "대강당", "x": 100, "y": 100}
+          ]
+        }
+      ]
+    }
+  ],
+  "sample_schedules": [
+    {
+      "id": "sch_01",
+      "title": "시스템프로그래밍 과제 제출",
+      "building": "IT관",
+      "room": "302호",
+      "time": "내일 오후 3:00",
+      "timestamp": "2026-10-30T15:00:00"
+    }
+  ]
+}
