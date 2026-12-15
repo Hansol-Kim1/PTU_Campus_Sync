@@ -5,6 +5,7 @@
 - 대상 기기: Galaxy Watch 7 (SM-L310, API 36) / 폰 없이 워치 단독 실행
 - 언어/UI: Kotlin, Jetpack Compose for Wear OS
 - 패키지: `com.example.ptucampussync`
+- 발표 자료: [PTU_Campus_Sync.pptx 내려받기](docs/PTU_Campus_Sync.pptx?raw=true)
 
 > 이 프로젝트는 개발 환경에서 빌드·실행해 보지 못한 상태로 작성된 부분이 있습니다. 코드 변경 후 Android Studio에서 빌드하고 실제 워치에서 확인하세요. (아래 [확인되지 않은 부분](#확인되지-않은-부분) 참고)
 
